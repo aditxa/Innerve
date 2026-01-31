@@ -1,0 +1,5 @@
+- [x] Remove Kokoro TTS references from constructor
+- [x] Update initTTS to set API key and status
+- [x] Replace async speak method with Eleven Labs API call
+- [x] Remove duplicate non-async speak method
+- [x] Test the voice functionality
